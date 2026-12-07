@@ -1,0 +1,20 @@
+{
+  "name": "irides_prism",
+  "package": "irides-prism",
+  "version": "1.0.0",
+  "title": "مكتبة irides_prism — مكتبة irides_prism للغة APL للغة APL",
+  "description": "مكتبة irides_prism للغة APL. كلمات عربية للغة APL تلف حزمة irides_prism.",
+  "entry": "irides_prism_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "irides-prism"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "irides_prism"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-irides_prism"
+}
